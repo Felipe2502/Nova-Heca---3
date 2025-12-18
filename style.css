@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --primary-color1: #fafafa;
+    --primary-color2: #142157;
+    --primary-color3: #d49d36f8;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav {
+    text-align: center;
+}
+
+.heca-logo-marca {
+    max-width: 220px;
+    mix-blend-mode: multiply;
+    position: relative;
+    right: 240%;
+    top: 30px;
+}
+
+li,
+a {
+    text-decoration: none;
+    display: inline-block;
+    flex-direction: column;
+    padding: 0px 11px;
+    position: relative;
+    top: -35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.homens-obra-servicos {
+    max-width: 440px;
+    width: 436px;
+    position: relative;
+    top: 8px;
+}
+
+.card-heca {
+    position: relative;
+    left: 33%;
+    top: -322px;
+    background-color: var(--primary-color2);
+    color: var(--primary-color1);
+    height: 32vh;
+}
+
+.titulo-heca {
+    position: relative;
+    top: 40px;
+    left: 4%;
+}
+
+.paragrafo-40anos {
+    position: relative;
+    top: 30px;
+    left: 4%;
+}
+
+.input-leiamais {
+    position: relative;
+    top: 50px;
+    left: 4%;
+    max-width: 130px;
+    width: 120px;
+    height: 5vh;
+    cursor: pointer;
+    background-color: var(--primary-color3);
+    border: none;
+    color: var(--primary-color1);
+}
+
+.titulo-atuacao {
+    position: relative;
+    left: 38%;
+    top: -290px;
+}
+
+.paragrafo-areasatuacao {
+    font-weight: bold;
+    font-size: 13pt;
+    position: relative;
+    left: 38%;
+    top: -296px;
+}
+
+.titulo-areas {
+    font-weight: 700;
+    color: #02376B;
+    font-size: 32px;
+    text-align: left;
+    position: relative;
+    top: -270px;
+    left: 38%;
+}
+
+.saneamento-recursos {
+    background-color: var(--primary-color2);
+    max-width: 250px;
+    height: 38vh;
+    border-radius: 8px;
+    border-radius: 10px 10px 50px 10px;
+    position: relative;
+    left: 35%;
+    top: -240px;
+    padding: 26px;
+    align-items: center;
+    min-height: 40vh;
+    transition: 400ms all ease-out;
+}
+
+.saneamento-recursos:hover {
+    background-color: #0067A6;
+}
+
+.saneamento-logo {
+    max-width: 60px;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 90%;
+    top: 30px;
+}
+
+.titulo-saneamento {
+    text-align: center;
+    color: var(--primary-color1);
+    font-size: 15pt;
+}
+
+.input-informacoes {
+    background-color: #189DFF;
+    border-radius: 5px;
+    text-transform: uppercase;
+    padding: 16px;
+    font-size: 12px;
+    border: none;
+    color: var(--primary-color1);
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: 48%;
+    display: block;
+}
+
+.card-obrasviarias {
+    background-color: var(--primary-color2);
+    max-width: 250px;
+    height: 38vh;
+    border-radius: 10px 10px 50px 10px;
+    align-items: center;
+    min-height: 40vh;
+    position: relative;
+    left: 56%;
+    top: -497px;
+    transition: 400ms all ease-out;
+}
+
+.card-obrasviarias:hover {
+    background-color: #0067A6;
+}
+
+.obras-viarias-logo {
+    max-width: 120px;
+    mix-blend-mode: multiply;
+    position: relative;
+    top: 50px;
+    left: 40%;
+}
+
+.titulo-obrasviarias {
+    color: var(--primary-color1);
+    text-align: center;
+    font-size: 14pt;
+    position: relative;
+    top: 3%;
+    right: 4%;
+}
+
+.input-informacoes2 {
+    background-color: #189DFF;
+    border-radius: 5px;
+    padding: 16px;
+    font-size: 12px;
+    border: none;
+    color: var(--primary-color1);
+    cursor: pointer;
+    margin-top: 52%;
+    position: relative;
+    left: 15%;
+}
+
+.card-construcaocivil {
+    background-color: var(--primary-color2);
+    max-width: 250px;
+    height: 38vh;
+    min-height: 40vh;
+    border-radius: 10px 10px 50px 10px;
+    align-items: center;
+    position: relative;
+    left: 77%;
+    top: -754px;
+    transition: 400ms all ease-out;
+}
+
+.card-construcaocivil:hover {
+    background-color: #0067A6;
+}
+
+.construcao-civil-logo {
+    max-width: 80px;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 80%;
+    top: 47px;
+}
+
+.titulo-construcaocivil {
+    color: var(--primary-color1);
+    font-size: 14pt;
+    text-align: center;
+    position: relative;
+    top: 3%;
+}
+
+.input-informacoes3 {
+    background-color: #189DFF;
+    border-radius: 5px;
+    padding: 16px;
+    font-size: 12px;
+    border: none;
+    color: var(--primary-color1);
+    margin-top: 65%;
+    cursor: pointer;
+    position: relative;
+    left: 15%;
+}
+
+.card-oleoegas {
+    background-color: var(--primary-color2);
+    max-width: 250px;
+    height: 38vh;
+    min-height: 40vh;
+    border-radius: 10px 10px 50px 10px;
+    align-items: center;
+    padding: 26px;
+    position: relative;
+    left: 35%;
+    margin-top: -54%;
+    transition: 400ms all ease-out;
+}
+
+.card-oleoegas:hover {
+    background-color: #0067A6;
+}
+
+.oleo-gas-logo {
+    max-width: 80px;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 56%;
+    top: 20px;
+}
+
+.titulo-oleogas {
+    color: var(--primary-color1);
+    text-align: center;
+    font-size: 14pt;
+    position: relative;
+    top: -6%;
+}
+
+.input-informacoes4 {
+    background-color: #189DFF;
+    border-radius: 5px;
+    padding: 16px;
+    font-size: 12px;
+    border: none;
+    color: var(--primary-color1);
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    margin-top: 24%;
+}
+
+.titulo-40anos-heca {
+    text-align: center;
+    font-size: 32px;
+    position: relative;
+    top: 120px;
+    z-index: 1;
+    color: var(--primary-color1);
+}
+
+.heca-footer-logo {
+    display: block;
+    height: 39vh;
+    position: relative;
+    right: 1%;
+    top: 70px;
+}
+
+iframe {
+    position: relative;
+    left: 29%;
+    top: -117px;
+    height: 310px;
+    border: 0;
+    z-index: 140;
+}
+
+.titulo-parceiros-clientes {
+    text-align: center;
+    color: #0D355C;
+    font-size: 32px;
+    position: relative;
+    top: -60px;
+}
+
+.slides {
+    display: inline-block;
+    flex-direction: column;
+}
+
+.slides img {
+    object-fit: contain;
+    display: inline-block;
+    flex-direction: column;
+    position: relative;
+    top: -60px;
+}
+
+.petrobras-logo {
+    max-width: 190px;
+    position: relative;
+    left: 50%;
+}
+
+.embasa-logo {
+    max-width: 270px;
+    mix-blend-mode: multiply;
+    position: relative;
+    left: 50%;
+}
+
+.codevasf-logo {
+    max-width: 200px;
+    position: relative;
+    left: 50%;
+}
